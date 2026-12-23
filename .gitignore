@@ -1,0 +1,19 @@
+# Build outputs
+dist/
+*.exe
+*.zip
+*.lnk
+SHA256SUMS.txt
+
+# User data & runtime state
+config.json
+likes.json
+history.json
+*.log
+*.tmp
+
+# OS / Editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
